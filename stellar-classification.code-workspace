@@ -3,5 +3,10 @@
 		{
 			"path": "."
 		}
-	]
+	],
+	"settings": {
+		"workbench.editorAssociations": {
+			"file:/**/*.csv": "jupyter-data-wrangler"
+		}
+	}
 }
