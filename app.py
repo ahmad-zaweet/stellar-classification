@@ -51,7 +51,6 @@ def predict_stellar_object(
 with gr.Blocks(
     analytics_enabled=False,
     title="Stellar Object Classifier",
-    fill_height=True,
     fill_width=True,
 ) as demo:
     gr.Markdown(HEADER_MD)
@@ -203,7 +202,7 @@ with gr.Blocks(
 
     gr.HTML(
         """
-        <footer style="position:fixed;bottom:0;left:0;right:0;z-index:100;
+        <footer style="width:100%;
                        background:var(--background-fill-primary);
                        border-top:1px solid var(--block-border-color);
                        display:flex;align-items:center;justify-content:center;gap:16px;
