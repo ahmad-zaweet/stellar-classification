@@ -1,3 +1,15 @@
+---
+title: Stellar Classification
+emoji: 🌌
+colorFrom: indigo
+colorTo: blue
+sdk: gradio
+sdk_version: "6.10.0"
+python_version: "3.12"
+app_file: app.py
+pinned: false
+---
+
 ![Stellar Classification Cover Image](images/stellar-classfication-cover-image.png)
 
 # Stellar Classification
