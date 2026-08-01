@@ -1,4 +1,4 @@
-FROM mambaorg/micromamba:1.5-bookworm-slim
+FROM mambaorg/micromamba:2.8-debian13-slim
 
 COPY --chown=$MAMBA_USER:$MAMBA_USER environment.yml /tmp/environment.yml
 
